@@ -710,7 +710,7 @@ namespace ClosedXML.Tests
                     var copy = ws2.DataValidations.ElementAt(i);
 
                     var originalRanges = string.Join(",", original.Ranges.Select(r => r.RangeAddress.ToString()));
-                    var copyRanges = string.Join(",", original.Ranges.Select(r => r.RangeAddress.ToString()));
+                    var copyRanges = string.Join(",", copy.Ranges.Select(r => r.RangeAddress.ToString()));
 
                     Assert.AreEqual(originalRanges, copyRanges);
                     Assert.AreEqual(original.AllowedValues, copy.AllowedValues);
